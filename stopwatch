@@ -1,0 +1,7 @@
+start
+  display "Enter elapsed time in seconds:"
+  input totalSeconds
+  minutes = totalSeconds / 60
+  seconds = totalSeconds MOD 60
+  display "Elapsed time is:", minutes, "minutes and", seconds, "seconds"
+end
